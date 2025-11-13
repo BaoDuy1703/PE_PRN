@@ -1,0 +1,17 @@
+@PRN232API_HostAddress = http://localhost:5171
+
+### Get all posts
+GET {{PRN232API_HostAddress}}/api/posts
+Accept: application/json
+
+### Create a post
+POST {{PRN232API_HostAddress}}/api/posts
+Content-Type: application/json
+
+{
+  "name": "Sample Post",
+  "description": "Description here",
+  "image": "https://example.com/image.png"
+}
+
+###
